@@ -1,1 +1,0 @@
-# kocogullari.github.io
